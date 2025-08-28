@@ -1,0 +1,41 @@
+
+
+pre {
+  color: #1c1c1c;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 4px;
+  text-align: left;
+}
+div.img {
+  display: flex;
+  justify-content: center;
+  
+}
+#btn {
+  color: white;
+  background-color: #4caf50;
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#inpt {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+body {
+  background: linear-gradient(135deg, #1c1c1c, #3a3a3a);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
